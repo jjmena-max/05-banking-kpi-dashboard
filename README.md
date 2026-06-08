@@ -130,4 +130,4 @@ The dataset is dimensional-model friendly:
 ---
 
 **Author** — Juan Jacobo Mena García · Economist, junior data analyst
-[LinkedIn](https://www.linkedin.com/in/jacobomena-data/) · jacobomena103@gmail.com
+[LinkedIn](https://www.linkedin.com/in/jacobomena-data/) · jjmena@unillanos.edu.co
